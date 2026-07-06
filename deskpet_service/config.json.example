@@ -1,0 +1,25 @@
+{
+    "_说明": "复制此文件为 config.json，填入你的真实 API Key。config.json 不会被提交到 Git。",
+    "deepseek": {
+        "api_key": "sk-你的deepseek-api-key",
+        "base_url": "https://api.deepseek.com",
+        "model": "deepseek-v4-pro"
+    },
+    "tavily": {
+        "api_key": "tvly-你的tavily-api-key",
+        "base_url": "https://api.tavily.com/search"
+    },
+    "dashscope": {
+        "api_key": "sk-你的阿里云dashscope-api-key",
+        "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "model": "qwen3.5-397b-a17b"
+    },
+    "server": {
+        "port": 5000,
+        "host": "0.0.0.0",
+        "debug": false
+    },
+    "client": {
+        "api_url": "http://localhost:5000"
+    }
+}

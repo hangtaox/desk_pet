@@ -1,0 +1,10 @@
+# Docker 构建排除
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.git/
+*.md
+.env
+.DS_Store
+Thumbs.db

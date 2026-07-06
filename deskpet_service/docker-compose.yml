@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  desk-pet-api:
+    build: .
+    container_name: desk-pet-api
+    ports:
+      - "5000:5000"
+    volumes:
+      # SQLite 数据库持久化
+      - ./data:/app/service/sql
+    environment:
+      - PORT=5000
+      - TZ=Asia/Shanghai
+    restart: unless-stopped

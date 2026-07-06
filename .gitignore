@@ -1,0 +1,40 @@
+# ===================================
+# 私有配置（包含 API Key，绝对不能提交！）
+# ===================================
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+.trae/
+
+# Claude
+.claude/
+
+# 数据库文件
+*.db
+*.db-shm
+*.db-wal
+
+# 日志文件
+logs/
+*.log
+
+# 测试缓存
+.pytest_cache/
+
+# 杂项
+.DS_Store
+Thumbs.db
